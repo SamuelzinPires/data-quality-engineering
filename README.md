@@ -87,4 +87,4 @@ python src/schemas.py            # roda a validação e gera os relatórios
 ## Próximos passos
 
 - Validação de registro único com **Pydantic** (complementar ao Pandera, para o caso de validar uma transação chegando individualmente).
-- Investigar a pequena divergência de contagem de duplicatas em `CustomerID` no resumo agregado.
+- Divergência pequena na contagem de duplicatas em `CustomerID` no resumo agregado: **não investigada**, porque os dados originais não estão mais disponíveis.
